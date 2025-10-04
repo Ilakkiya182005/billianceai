@@ -52,15 +52,7 @@ const teamMembers = [
     description:
       "As a versatile link between our technical and strategic teams, Dhriti ensures our operations run with seamless efficiency. Her role encompasses product management, client relations, and strategic planning, guaranteeing our innovative AI solutions are perfectly aligned with our clients' business objectives. Dhriti's agility and holistic oversight are key to transforming great ideas into market-ready products.",
     image: "dhriti-photo.png",
-  },
-  {
-    name: "HARISH BALAJI",
-    role: "Sales & Marketing",
-    quote: "We don't sell AI; we sell our clients a competitive advantage. We provide a clear path to smarter decisions, greater efficiency, and increased profitability.",
-    description:
-      "Harish serves as the crucial bridge between our advanced AI technology and the business goals of our clients. He specializes in articulating the value of our solutions, translating complex capabilities into clear, measurable ROI. By understanding the unique challenges of the retail sector, he forges strategic partnerships and drives the growth of Billiance AI.",
-    image: "harish-photo.png",
-  },
+  }
 ];
 
 // --- Header ---
@@ -72,7 +64,7 @@ const Header = () => {
 
   return (
     <header className="header">
-      <nav className="nav">
+      {/* <nav className="nav">
         <Link to = "/" className="nav-brand">
           <img src="/assets/logo.png" alt="Billiance AI Logo" className="logo-icon" />
           <span className="logo-text">billianceai</span>
@@ -111,9 +103,10 @@ const Header = () => {
         <div className="team-photo-bg">
           <img src="/assets/team-banner.png" alt="Team Banner" className="team-banner-img" />
         </div>
-      </div>
+      </div> */}
 
-      <div className="container">
+     
+     <div className="container" style={{ paddingLeft: '200px' }}>
         <div className="company-content">
           <div className="company-left">
             <p className="company-description">
